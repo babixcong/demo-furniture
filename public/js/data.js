@@ -21,7 +21,7 @@ window.HM = (function () {
     languages: [
       { code: "vi", label: "VI", name: "Tiếng Việt" },
       { code: "en", label: "EN", name: "English" },
-      { code: "ja", label: "日本語", name: "日本語" }
+      { code: "ja", label: "JP", name: "日本語" }
     ],
     // Form submissions (contact.html: đặt lịch / tư vấn, professionals.html: đối tác).
     // The browser POSTs to the Cloudflare Worker (worker/index.js), which checks Turnstile and
